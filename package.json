@@ -1,0 +1,20 @@
+{
+  "name": "practicanode",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/jk2212/PracticaNode#readme",
+  "bugs": {
+    "url": "https://github.com/jk2212/PracticaNode/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jk2212/PracticaNode.git"
+  },
+  "license": "ISC",
+  "author": "yq",
+  "type": "commonjs",
+  "main": "service.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
